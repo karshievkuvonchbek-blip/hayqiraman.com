@@ -3,160 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hayqiraman</title>
-<style>
-  :root {
-    --ink: #0f1b2b;
-    --paper: #f3efe6;
-    --rule: #c9a24b;
-    --rule-dim: rgba(201,162,75,0.35);
-    --text-dim: #9fb0c4;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    background: var(--ink);
-    color: var(--paper);
-    font-family: Georgia, 'Times New Roman', serif;
-    line-height: 1.5;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .masthead {
-    border-bottom: 3px double var(--rule);
-    padding: 2.5rem 1.5rem 1.5rem;
-    text-align: center;
-  }
-
-  .masthead .eyebrow {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
-    color: var(--text-dim);
-    margin-bottom: 0.6rem;
-  }
-
-  .masthead h1 {
-    font-size: clamp(2.6rem, 10vw, 4.6rem);
-    letter-spacing: 0.03em;
-    font-weight: 400;
-  }
-
-  .masthead p.tagline {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 0.95rem;
-    color: var(--text-dim);
-    margin-top: 0.7rem;
-    max-width: 32rem;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  main {
-    flex: 1;
-    max-width: 640px;
-    width: 100%;
-    margin: 0 auto;
-    padding: 2.5rem 1.5rem 1rem;
-  }
-
-  .section-label {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
-    color: var(--rule);
-    border-top: 1px solid var(--rule-dim);
-    padding-top: 0.5rem;
-    margin-bottom: 1.2rem;
-  }
-
-  ul.index {
-    list-style: none;
-  }
-
-  ul.index li {
-    border-bottom: 1px solid var(--rule-dim);
-  }
-
-  ul.index li a {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 1rem;
-    padding: 1rem 0.1rem;
-    color: var(--paper);
-    text-decoration: none;
-    font-size: 1.15rem;
-  }
-
-  ul.index li a:hover,
-  ul.index li a:focus-visible {
-    color: var(--rule);
-  }
-
-  ul.index li .platform {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 0.75rem;
-    letter-spacing: 0.04em;
-    color: var(--text-dim);
-    white-space: nowrap;
-  }
-
-  .note {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 0.85rem;
-    color: var(--text-dim);
-    margin-top: 2.2rem;
-    line-height: 1.6;
-  }
-
-  footer {
-    text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 0.75rem;
-    color: var(--text-dim);
-    padding: 1.5rem;
-    border-top: 1px solid var(--rule-dim);
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    ul.index li a { transition: color 0.15s ease; }
-  }
-</style>
+<title>Articles — Hayqiraman</title>
+<link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
 
-  <header class="masthead">
-    <div class="eyebrow">COMMENTARY · INTERNATIONAL LAW · POLITICS</div>
-    <h1>Hayqiraman</h1>
-    <p class="tagline">Opinion and analysis on international law, international politics, and politics at home — read, watched, and heard.</p>
+  <header class="site-header">
+    <div class="row">
+      <a class="brand" href="../index.html">Hayqiraman</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="index.html" class="active">Articles</a>
+      </nav>
+      <div class="lang-switch">
+        <a href="index.html" class="active">EN</a>
+        <a href="../../uz/articles/index.html">UZ</a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <div class="section-label">LISTEN &amp; WATCH</div>
+    <div class="section-label">ALL ARTICLES</div>
     <ul class="index">
-      <li><a href="https://open.spotify.com/show/hayqiraman" target="_blank" rel="noopener">Podcast <span class="platform">SPOTIFY · @hayqiraman</span></a></li>
-      <li><a href="https://www.youtube.com/@uzbright" target="_blank" rel="noopener">Episodes &amp; videos <span class="platform">YOUTUBE · @uzbright</span></a></li>
-      <li><a href="https://www.tiktok.com/@hayqiraman" target="_blank" rel="noopener">Short clips <span class="platform">TIKTOK · @hayqiraman</span></a></li>
+      <li><a href="welcome.html">Welcome to Hayqiraman <span class="meta">— latest</span></a></li>
     </ul>
-
-    <div class="section-label" style="margin-top: 2.2rem;">FOLLOW</div>
-    <ul class="index">
-      <li><a href="https://www.instagram.com/hayqiraman" target="_blank" rel="noopener">Hayqiraman <span class="platform">INSTAGRAM · @hayqiraman</span></a></li>
-      <li><a href="https://www.instagram.com/realuzbright" target="_blank" rel="noopener">Personal <span class="platform">INSTAGRAM · @realuzbright</span></a></li>
-      <li><a href="https://x.com/uzbright" target="_blank" rel="noopener">Notes &amp; reactions <span class="platform">X · @uzbright</span></a></li>
-    </ul>
-
-    <p class="note">This page is a placeholder while the full site is being built.</p>
   </main>
 
   <footer>&copy; <span id="year"></span> Hayqiraman</footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
